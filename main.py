@@ -7,10 +7,7 @@ and the line is fixed, so every sandbox run writes the same bytes.
 
 from pathlib import Path
 
-ENTRY = (
-    "[BUG] The app locked me out of my own house after I changed "
-    "the code and told nobody, including me"
-)
+ENTRY = "Bug: App marked my medicine childproof; now I need a child"
 DESTINATION = Path("/output/entry.txt")
 MAX_CHARS = 200
 
